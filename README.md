@@ -281,6 +281,7 @@ support-ticket-triage/
 ## 🎓 About
 
 Built as part of the **Cloudboosta Academy** AI on AWS course.
+
 **Emmanuel Ekwonu**: Cloud / DevOps / SRE engineer.
 
 `#LearningWithCloudboosta` `#AmazonBedrock` `#n8n` `#CustomerSupport` `#AWS`
