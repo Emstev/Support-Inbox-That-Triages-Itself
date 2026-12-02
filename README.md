@@ -9,6 +9,9 @@
 ![Built with](https://img.shields.io/badge/Built%20with-Cloudboosta-purple)
 
 ![Architecture](architecture)
+![Architecture](datatable.png)
+![Architecture](Gmail.png)
+![Architecture](execution.png)
 
 ---
 
